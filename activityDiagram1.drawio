@@ -392,7 +392,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="Copy of Page-2" id="7NAo_n4bUmK6oWV9mYsR">
-    <mxGraphModel dx="1342" dy="490" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2000" math="0" shadow="0">
+    <mxGraphModel dx="774" dy="283" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2000" math="0" shadow="0">
       <root>
         <mxCell id="1N97VPg2DGs13yBq1jaX-0" />
         <mxCell id="1N97VPg2DGs13yBq1jaX-1" parent="1N97VPg2DGs13yBq1jaX-0" />
@@ -693,10 +693,13 @@
         <mxCell id="A_0lujR8Ls0kXTPca_GX-14" parent="1N97VPg2DGs13yBq1jaX-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Generate QR Code" vertex="1">
           <mxGeometry height="60" width="120" x="1840" y="466" as="geometry" />
         </mxCell>
-        <mxCell id="A_0lujR8Ls0kXTPca_GX-17" edge="1" parent="1N97VPg2DGs13yBq1jaX-1" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
-          <mxGeometry relative="1" x="-0.6373" as="geometry">
-            <mxPoint x="1647" y="526" as="sourcePoint" />
-            <mxPoint x="1640" y="1220" as="targetPoint" />
+        <mxCell id="A_0lujR8Ls0kXTPca_GX-17" edge="1" parent="1N97VPg2DGs13yBq1jaX-1" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.52;entryY=-0.2;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry relative="1" x="-0.6437" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640.4" y="530" />
+            </Array>
+            <mxPoint x="1647" y="530" as="sourcePoint" />
+            <mxPoint x="1640.4" y="1234" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="A_0lujR8Ls0kXTPca_GX-18" edge="1" parent="1N97VPg2DGs13yBq1jaX-1" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
