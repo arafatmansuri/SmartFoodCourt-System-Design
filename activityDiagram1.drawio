@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36" pages="3">
   <diagram id="Zx533SfHyEvo8AS20CSG" name="Customer Activity Diagram">
-    <mxGraphModel dx="823" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="2000" math="0" shadow="0">
+    <mxGraphModel dx="-125" dy="407" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="2000" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -239,11 +239,14 @@
             <mxPoint x="1523" y="1887" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="TnKJIjSMIcNCf7hbAunC-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Customer Activity Diagram" vertex="1">
+          <mxGeometry height="30" width="248" x="1010" y="50" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram name="Stall Activity Diagram" id="7NAo_n4bUmK6oWV9mYsR">
-    <mxGraphModel dx="3305" dy="2142" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1500" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1300" pageHeight="1500" math="0" shadow="0">
       <root>
         <mxCell id="1N97VPg2DGs13yBq1jaX-0" />
         <mxCell id="1N97VPg2DGs13yBq1jaX-1" parent="1N97VPg2DGs13yBq1jaX-0" />
@@ -587,11 +590,14 @@
         <mxCell id="eA-uXr0N6cExJaNAsVO9-67" parent="eA-uXr0N6cExJaNAsVO9-68" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
           <mxGeometry height="30" width="30" x="674.5" y="1201" as="geometry" />
         </mxCell>
+        <mxCell id="-Cfvj1LsNHAbIphYXZHi-0" parent="1N97VPg2DGs13yBq1jaX-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Stall Activity Diagram" vertex="1">
+          <mxGeometry height="30" width="200" x="1300" y="50" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram name="Admin Activity Diagram" id="ryM-0hc_u5xGwhlB_B6e">
-    <mxGraphModel dx="4843" dy="1770" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1500" math="0" shadow="0">
+    <mxGraphModel dx="1509" dy="702" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1500" math="0" shadow="0">
       <root>
         <mxCell id="SjwA5uRyc6yRsp-d3RrZ-0" />
         <mxCell id="SjwA5uRyc6yRsp-d3RrZ-1" parent="SjwA5uRyc6yRsp-d3RrZ-0" />
@@ -1030,6 +1036,9 @@
             <mxPoint y="-2" as="offset" />
             <mxPoint x="60" y="282" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="m__ctiaAsW0PQiRHHBpb-0" parent="SjwA5uRyc6yRsp-d3RrZ-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;" value="Admin Activity Diagram" vertex="1">
+          <mxGeometry height="30" width="214" y="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
